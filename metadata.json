@@ -1,0 +1,6 @@
+{
+  "name": "Ahmad Mobile Shop",
+  "description": "Mobile recharge and shop app for Ahmad Mobile Shop",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
